@@ -6,11 +6,11 @@ This repo tracks my daily problem-solving progress as I build strong algorithmic
 ## 🔥 My Coding Streak
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=yogeshkumawat-in&theme=dark)
-![Commits](https://img.shields.io/badge/Total_Commits-100-blue)
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yogeshkumawat-in&include_all_commits=true&show_icons=true&theme=tokyonight)
 
 ![Started](https://img.shields.io/badge/Started-December-yellow)
-
-![Challenge](https://img.shields.io/badge/Challenge-365_Days-green)
 
 ## Primary Resource
 - **Roadmap:** Striver's A2Z DSA Sheet (takeUforward)
