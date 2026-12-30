@@ -3,14 +3,18 @@
 Welcome to my **Data Structures & Algorithms (DSA)** repository! 
 
 This repo tracks my daily problem-solving progress as I build strong algorithmic foundations and prepare for technical interviews. I am primarily following **Striver's A2Z DSA Sheet** alongside curated **LeetCode** problems, organizing every solution by topic for easy revision.
-## 🔥 My Coding Streak
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=yogeshkumawat-in&theme=dark)
-## 📊 GitHub Statistics
+## 🚀 DSA Journey | Progress Tracker
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yogeshkumawat-in&show_icons=true&include_all_commits=true&theme=dark)
+![DSA Started](https://img.shields.io/badge/DSA_Started-26_Dec_2026-blue?style=for-the-badge)
+![Language](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)
+![Last Commit](https://img.shields.io/github/last-commit/yogeshkumawat-in/DSA-PROBLEM-SOLVING?style=for-the-badge)
 
-![Started](https://img.shields.io/badge/Started-December-yellow)
+![Monthly Commits](https://img.shields.io/github/commit-activity/m/yogeshkumawat-in/DSA-PROBLEM-SOLVING?style=for-the-badge)
+![Total Commits](https://img.shields.io/github/commit-activity/t/yogeshkumawat-in/DSA-PROBLEM-SOLVING?style=for-the-badge)
+![Repository Size](https://img.shields.io/github/repo-size/yogeshkumawat-in/DSA-PROBLEM-SOLVING?style=for-the-badge)
+
+![Current Streak](https://streak-stats.demolab.com?user=yogeshkumawat-in&mode=daily&hide_border=true)
 
 ## Primary Resource
 - **Roadmap:** Striver's A2Z DSA Sheet (takeUforward)
