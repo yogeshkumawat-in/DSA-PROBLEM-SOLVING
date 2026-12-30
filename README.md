@@ -7,7 +7,6 @@ This repo tracks my daily problem-solving progress as I build strong algorithmic
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=yogeshkumawat-in&theme=dark)
 ## 📊 GitHub Statistics
-## 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yogeshkumawat-in&show_icons=true&include_all_commits=true&theme=dark)
 
