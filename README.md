@@ -3,6 +3,14 @@
 Welcome to my **Data Structures & Algorithms (DSA)** repository! 
 
 This repo tracks my daily problem-solving progress as I build strong algorithmic foundations and prepare for technical interviews. I am primarily following **Striver's A2Z DSA Sheet** alongside curated **LeetCode** problems, organizing every solution by topic for easy revision.
+## 🔥 My Coding Streak
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=yogeshkumawat-in&theme=dark)
+![Commits](https://img.shields.io/badge/Total_Commits-100-blue)
+
+![Started](https://img.shields.io/badge/Started-December-yellow)
+
+![Challenge](https://img.shields.io/badge/Challenge-365_Days-green)
 
 ## Primary Resource
 - **Roadmap:** Striver's A2Z DSA Sheet (takeUforward)
