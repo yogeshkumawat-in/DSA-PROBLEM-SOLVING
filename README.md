@@ -28,7 +28,7 @@ This repo tracks my daily problem-solving progress as I build strong algorithmic
 ## Repository Structure
 Solutions are grouped sequentially by topic following the A2Z roadmap:
 
-## 📚 DSA Roadmap & Progress (0 / 495)
+## 📚 DSA Roadmap 
 
 | # | Topic | Key Subtopics | Progress |
 | :-: | :--- | :--- | :-: |
